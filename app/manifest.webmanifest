@@ -1,0 +1,18 @@
+{
+  "name": "SOVA — сон для тих, хто лягає пізно",
+  "short_name": "SOVA",
+  "description": "Рішення на ніч, план дня і програма «21 ніч» для тих, хто лягає пізно.",
+  "lang": "uk",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D0D0F",
+  "theme_color": "#0D0D0F",
+  "icons": [
+    { "src": "/app/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/app/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/app/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/app/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
